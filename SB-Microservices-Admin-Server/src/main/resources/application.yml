@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: SB-Microservices-Admin-Server
+#  boot:
+#    admin:
+#      client:  
+#        url: http://localhost:1111 
+server:
+   port: 1010

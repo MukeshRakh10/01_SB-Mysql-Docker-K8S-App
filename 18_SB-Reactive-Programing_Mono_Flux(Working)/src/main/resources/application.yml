@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: 17_SB-Reactive-Programing_Mono_Flux
+server:
+  port: 9090

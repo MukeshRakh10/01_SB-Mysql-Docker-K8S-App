@@ -1,0 +1,21 @@
+package in.mk;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@SpringBootApplication
+@RestController
+public class SbFirstProjectApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(SbFirstProjectApplication.class, args);
+	}
+
+	@GetMapping("/")
+	public String welcom() {
+		return "<h1><marquee><b><u>Shree Ganeshay Namah .... Welcome to Spring Boot</u></b></marquee></h1>";
+	}
+
+}

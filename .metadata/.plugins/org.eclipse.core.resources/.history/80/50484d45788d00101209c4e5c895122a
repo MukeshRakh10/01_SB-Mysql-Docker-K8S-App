@@ -1,0 +1,27 @@
+package in.mk;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.context.ConfigurableApplicationContext;
+
+@SpringBootApplication
+public class Application {
+
+	public static void main(String[] args) {
+		ConfigurableApplicationContext context = SpringApplication.run(Application.class, args);
+
+		EmployeeRepository empRepo = context.getBean(EmployeeRepository.class);
+		ProjectRepository proRepo = context.getBean(ProjectRepository.class);
+		
+		List<Employee> empList = new ArrayList<>();
+		empList.add(new Employee(1,"David",10l));
+		
+		
+		
+
+	}
+
+}

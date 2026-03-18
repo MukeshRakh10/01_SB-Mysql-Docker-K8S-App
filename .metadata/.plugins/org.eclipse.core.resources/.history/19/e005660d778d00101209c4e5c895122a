@@ -1,0 +1,31 @@
+package in.mk;
+
+import java.util.List;
+
+import jakarta.persistence.CascadeType;
+import jakarta.persistence.Entity;
+import jakarta.persistence.JoinColumn;
+import jakarta.persistence.JoinTable;
+import jakarta.persistence.ManyToMany;
+import jakarta.persistence.Table;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+import jakarta.persistence.Column;
+@Data
+@Entity
+@Table(name = "many_to_many_employee")
+public class Employee {
+
+	private Integer id;
+	private String empName;
+	private Long empSalary;
+
+	@ManyToMany(cascade = CascadeType.ALL)
+    @JoinTable(
+        name = "many_to_many_employee_project_join_table",
+        joinColumns = @JoinColumn(name = "employee_id"),
+        inverseJoinColumns = @JoinColumn(name = "project_id")
+    )
+    private List<Project> projects;
+}

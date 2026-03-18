@@ -1,0 +1,16 @@
+package in.mk;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Table;
+import lombok.Data;
+
+@Data
+@Entity
+@Table(name = "many_to_many_project")
+public class Project {
+	
+ private Integer pId;
+ private String name;
+	
+
+}

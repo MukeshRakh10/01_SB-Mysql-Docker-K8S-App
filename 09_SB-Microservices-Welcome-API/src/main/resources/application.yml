@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: WELCOME-API
+  boot:
+    admin:
+      client:
+        url: http://localhost:1010/
+server:
+  port: 1121
+management:
+ endpoints:
+  web:
+   exposure:
+    include : '*'

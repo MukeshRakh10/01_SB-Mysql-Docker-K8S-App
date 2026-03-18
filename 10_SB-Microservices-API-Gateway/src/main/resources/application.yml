@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: SPRING-CLOUD-API-GATEWAY
+  cloud:
+    gateway:
+     server:
+      webmvc:
+        routes:
+          - id: greet-api
+            uri: lb://GREET-API
+            predicates:
+              - Path=/greet
+          - id: welcome-api
+            uri: lb://WELCOME-API
+            predicates:
+              - Path=/welcome
+server:
+  port: 9999
+  
+  

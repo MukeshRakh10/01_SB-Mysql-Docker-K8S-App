@@ -1,0 +1,57 @@
+[
+	{
+		"custId": 101,
+		"custName": "Mukesh",
+		"custPhNo": 8767982683,
+		"email": "mukesh10.rakh@gmail.com",
+		"address": {
+			"city": "Pune",
+			"state": "MH",
+			"country": "India"
+		}
+	},
+	{
+		"custId": 102,
+		"custName": "Ramesh",
+		"custPhNo": 8767982684,
+		"email": "ramesh@gmail.com",
+		"address": {
+			"city": "Pune",
+			"state": "MH",
+			"country": "India"
+		}
+	},
+	{
+		"custId": 103,
+		"custName": "Rajest",
+		"custPhNo": 8767982685,
+		"email": "rajesh10@gmail.com",
+		"address": {
+			"city": "Pune",
+			"state": "MH",
+			"country": "India"
+		}
+	},
+	{
+		"custId": 104,
+		"custName": "Satish",
+		"custPhNo": 8767982686,
+		"email": "sathish07.rakh@gmail.com",
+		"address": {
+			"city": "Pune",
+			"state": "MH",
+			"country": "India"
+		}
+	},
+	{
+		"custId": 105,
+		"custName": "Gorakh",
+		"custPhNo": 8767982687,
+		"email": "gorakh@gmail.com",
+		"address": {
+			"city": "Pune",
+			"state": "MH",
+			"country": "India"
+		}
+	}
+]

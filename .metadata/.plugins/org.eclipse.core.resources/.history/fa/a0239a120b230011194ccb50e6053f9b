@@ -1,0 +1,5 @@
+package in.mk.entity;
+
+public class Book {
+
+}

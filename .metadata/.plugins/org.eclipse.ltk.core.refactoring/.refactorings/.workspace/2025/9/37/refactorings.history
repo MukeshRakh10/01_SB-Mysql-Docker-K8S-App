@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;13_SB-Hibernate_Many_To_Many&apos; to &apos;14_SB-Hibernate_Many_To_Many&apos;" description="Rename resource &apos;13_SB-Hibernate_Many_To_Many&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/13_SB-Hibernate_Many_To_Many" name="14_SB-Hibernate_Many_To_Many" stamp="1757419667148" updateReferences="true"/>
+</session>

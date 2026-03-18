@@ -1,0 +1,21 @@
+package in.mk;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Table;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@Entity
+@Table(name = "many_to_many_employee")
+@NoArgsConstructor
+@AllArgsConstructor
+public class Employee {
+	
+	private Integer id;
+	private String empName;
+	private Long empSalary;
+	
+
+}

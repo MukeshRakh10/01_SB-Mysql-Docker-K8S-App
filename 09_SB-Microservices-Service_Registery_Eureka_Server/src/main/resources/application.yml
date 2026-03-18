@@ -1,0 +1,8 @@
+Server:
+  port: 8761
+spring:
+  application:
+    name: 09_SB-Microservices-Service_Registery_Eureka_Server
+eureka:
+  client:
+    register-with-eureka: false   # prevent server from registering itself

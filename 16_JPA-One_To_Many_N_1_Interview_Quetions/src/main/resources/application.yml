@@ -1,0 +1,17 @@
+server:
+  port: 9090
+spring:
+  application:
+    name: 16_JPA-One_To_Many_N_1_Interview_Example
+  datasource:
+    driver-class-name: oracle.jdbc.OracleDriver
+    password: root
+    url: jdbc:oracle:thin:@localhost:1521:xe
+    username: MUKESH
+  jpa:
+    hibernate:
+      ddl-auto: create
+    show-sql: true
+    properties:
+      hibernate:
+#       format_sql: true
